@@ -1,0 +1,38 @@
+[
+  {
+    "id": "traffic",
+    "filename": "traffic.jpg",
+    "scenario": "Traffic Safety",
+    "suggested_queries": ["a person on a motorcycle without a helmet", "a person on a motorcycle with a helmet"]
+  },
+  {
+    "id": "shelf",
+    "filename": "shelf.jpg",
+    "scenario": "Retail Shelf Monitoring",
+    "suggested_queries": ["empty space on a shelf", "stocked product"]
+  },
+  {
+    "id": "parking",
+    "filename": "parking.jpg",
+    "scenario": "Parking Management",
+    "suggested_queries": ["empty parking spot", "occupied parking spot"]
+  },
+  {
+    "id": "tiles",
+    "filename": "tiles.jpg",
+    "scenario": "Quality Inspection",
+    "suggested_queries": ["a cracked tile", "a damaged surface"]
+  },
+  {
+    "id": "crops",
+    "filename": "crops.jpg",
+    "scenario": "Agriculture",
+    "suggested_queries": ["a diseased leaf", "a healthy plant"]
+  },
+  {
+    "id": "construction",
+    "filename": "construction.jpg",
+    "scenario": "Workplace Safety",
+    "suggested_queries": ["a construction worker without a safety vest", "a worker wearing a hard hat"]
+  }
+]
